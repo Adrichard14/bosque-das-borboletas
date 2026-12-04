@@ -1,5 +1,5 @@
 // ===== CONFIGURAÇÃO (edite aqui) =====
-const WHATSAPP = "";                       // ex.: "5553999999999" (55 + DDD + número)
+const WHATSAPP = "555399557183";           // 55 + DDD + número
 const PLANTIO = new Date("2026-11-28T10:00:00-03:00");
 const QTD_BORBOLETAS = 3;                  // borboletas voando pela página
 // =====================================
