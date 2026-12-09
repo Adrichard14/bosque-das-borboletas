@@ -8,7 +8,7 @@
 <meta property="og:title" content="Bosque das Borboletas">
 <meta property="og:description" content="Para que o amor continue florescendo. Um bosque de ipês em Bagé, em memória dos filhos que partiram.">
 <meta property="og:image" content="assets/logo.png">
-<link rel="icon" href="assets/logo.png">
+<link rel="icon" href="assets/favicon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@600&family=Lora:ital,wght@0,500;0,600;1,400&family=Nunito:wght@400;600;700&display=swap" rel="stylesheet">
@@ -31,10 +31,11 @@
 <div id="sky" aria-hidden="true"></div>
 
 <header class="top" id="top">
-  <a href="#inicio" class="brand"><img src="assets/logo.png" alt="" width="46" height="40"><span>Bosque das Borboletas</span></a>
+  <a href="#inicio" class="brand"><img src="assets/logo.webp" alt="" width="46" height="40"><span>Bosque das Borboletas</span></a>
   <nav>
     <a href="#projeto">O projeto</a>
     <a href="#plantios">Plantios</a>
+    <a href="#galeria">Galeria</a>
     <a href="#ajudar">Como ajudar</a>
     <a href="#contato" class="nav-cta">Contato</a>
   </nav>
@@ -46,7 +47,7 @@
   <div class="sun" aria-hidden="true"></div>
   <div class="rays" aria-hidden="true"></div>
   <div class="hero-content">
-    <img class="hero-logo" src="assets/logo.png" alt="Bosque das Borboletas — Para que o amor continue florescendo." width="341" height="294">
+    <img class="hero-logo" fetchpriority="high" src="assets/logo.webp" alt="Bosque das Borboletas — Para que o amor continue florescendo." width="341" height="294">
     <p class="hero-sub">Um bosque de ipês em Bagé, plantado em memória dos filhos que partiram.</p>
     <div class="hero-btns">
       <a class="btn" href="#projeto">Conheça o projeto</a>
@@ -127,6 +128,85 @@
   </div>
 </section>
 
+<!-- ===== galeria ===== -->
+<section id="galeria" class="sec cream pt0">
+  <div class="wrap">
+    <p class="tag center reveal">Galeria</p>
+    <h2 class="center reveal">Momentos que <span class="script">florescem</span></h2>
+    <div class="tabs reveal" role="tablist" aria-label="Álbuns da galeria">
+      <button type="button" role="tab" id="t-comeco" aria-controls="g-comeco" aria-selected="true">Como tudo começou</button>
+      <button type="button" role="tab" id="t-inauguracao" aria-controls="g-inauguracao" aria-selected="false" tabindex="-1">Inauguração · 7/11</button>
+      <button type="button" role="tab" id="t-dia-a-dia" aria-controls="g-dia-a-dia" aria-selected="false" tabindex="-1">Dia a dia</button>
+    </div>
+    <div class="album" id="g-comeco" role="tabpanel" aria-labelledby="t-comeco">
+      <p class="album-intro">Os primeiros passos: o apoio especializado, a autorização da prefeitura e o projeto chegando à comunidade.</p>
+      <div class="videos">
+        <button class="yt" type="button" data-video="comeco" hidden><span class="yt-t">Como tudo começou</span></button>
+      </div>
+      <div class="grid">
+      <a class="ph" href="assets/galeria/comeco/01-primeira-selfie-g.webp"><img src="assets/galeria/comeco/01-primeira-selfie-400.webp" srcset="assets/galeria/comeco/01-primeira-selfie-400.webp 400w, assets/galeria/comeco/01-primeira-selfie-g.webp 720w" sizes="(max-width:900px) 50vw, 340px" width="400" height="889" alt="A primeira selfie" loading="lazy" decoding="async"></a>
+      <a class="ph" href="assets/galeria/comeco/02-eu-e-minha-psicologa-janete-g.webp"><img src="assets/galeria/comeco/02-eu-e-minha-psicologa-janete-400.webp" srcset="assets/galeria/comeco/02-eu-e-minha-psicologa-janete-400.webp 400w, assets/galeria/comeco/02-eu-e-minha-psicologa-janete-800.webp 800w" sizes="(max-width:900px) 50vw, 340px" width="400" height="400" alt="Com a psicóloga Janete, do grupo de apoio especializado" loading="lazy" decoding="async"></a>
+      <a class="ph" href="assets/galeria/comeco/03-eu-e-minha-psicolga-janete-g.webp"><img src="assets/galeria/comeco/03-eu-e-minha-psicolga-janete-400.webp" srcset="assets/galeria/comeco/03-eu-e-minha-psicolga-janete-400.webp 400w, assets/galeria/comeco/03-eu-e-minha-psicolga-janete-800.webp 800w" sizes="(max-width:900px) 50vw, 340px" width="400" height="533" alt="Com a psicóloga Janete" loading="lazy" decoding="async"></a>
+      <a class="ph" href="assets/galeria/comeco/04-autorizacao-prefeitura-bage-g.webp"><img src="assets/galeria/comeco/04-autorizacao-prefeitura-bage-400.webp" srcset="assets/galeria/comeco/04-autorizacao-prefeitura-bage-400.webp 400w, assets/galeria/comeco/04-autorizacao-prefeitura-bage-800.webp 800w" sizes="(max-width:900px) 50vw, 340px" width="400" height="711" alt="A autorização da Prefeitura de Bagé" loading="lazy" decoding="async"></a>
+      <a class="ph" href="assets/galeria/comeco/05-whatsapp-image-2026-11-03-at-12-09-15-g.webp"><img src="assets/galeria/comeco/05-whatsapp-image-2026-11-03-at-12-09-15-400.webp" srcset="assets/galeria/comeco/05-whatsapp-image-2026-11-03-at-12-09-15-400.webp 400w, assets/galeria/comeco/05-whatsapp-image-2026-11-03-at-12-09-15-800.webp 800w" sizes="(max-width:900px) 50vw, 340px" width="400" height="298" alt="Matéria no jornal: o bosque será inaugurado com homenagem a mais de 20 famílias" loading="lazy" decoding="async"></a>
+      <a class="ph" href="assets/galeria/comeco/06-folder-dicas-g.webp"><img src="assets/galeria/comeco/06-folder-dicas-400.webp" srcset="assets/galeria/comeco/06-folder-dicas-400.webp 400w, assets/galeria/comeco/06-folder-dicas-800.webp 800w" sizes="(max-width:900px) 50vw, 340px" width="400" height="283" alt="Folder “Onde há luto, há amor”" loading="lazy" decoding="async"></a>
+      </div>
+    </div>
+    <div class="album" id="g-inauguracao" role="tabpanel" aria-labelledby="t-inauguracao" hidden>
+      <p class="album-intro">7 de novembro de 2026, no Parque do Gaúcho. Mais de 20 famílias plantaram as primeiras mudas de ipê.</p>
+      <div class="videos">
+        <button class="yt" type="button" data-video="inauguracao" hidden><span class="yt-t">A inauguração</span></button>
+        <button class="yt" type="button" data-video="inauguracao-2" hidden><span class="yt-t">Plantio na inauguração</span></button>
+      </div>
+      <div class="grid">
+      <a class="ph" href="assets/galeria/inauguracao/01-whatsapp-image-2026-11-07-at-16-59-03-g.webp"><img src="assets/galeria/inauguracao/01-whatsapp-image-2026-11-07-at-16-59-03-400.webp" srcset="assets/galeria/inauguracao/01-whatsapp-image-2026-11-07-at-16-59-03-400.webp 400w, assets/galeria/inauguracao/01-whatsapp-image-2026-11-07-at-16-59-03-800.webp 800w" sizes="(max-width:900px) 50vw, 340px" width="400" height="300" alt="A placa do Bosque das Borboletas" loading="lazy" decoding="async"></a>
+      <a class="ph" href="assets/galeria/inauguracao/02-familia-g.webp"><img src="assets/galeria/inauguracao/02-familia-400.webp" srcset="assets/galeria/inauguracao/02-familia-400.webp 400w, assets/galeria/inauguracao/02-familia-800.webp 800w" sizes="(max-width:900px) 50vw, 340px" width="400" height="533" alt="Família" loading="lazy" decoding="async"></a>
+      <a class="ph" href="assets/galeria/inauguracao/03-arturzinho-plantando-g.webp"><img src="assets/galeria/inauguracao/03-arturzinho-plantando-400.webp" srcset="assets/galeria/inauguracao/03-arturzinho-plantando-400.webp 400w, assets/galeria/inauguracao/03-arturzinho-plantando-g.webp 720w" sizes="(max-width:900px) 50vw, 340px" width="400" height="711" alt="Arturzinho plantando" loading="lazy" decoding="async"></a>
+      <a class="ph" href="assets/galeria/inauguracao/04-amigos-g.webp"><img src="assets/galeria/inauguracao/04-amigos-400.webp" srcset="assets/galeria/inauguracao/04-amigos-400.webp 400w, assets/galeria/inauguracao/04-amigos-800.webp 800w" sizes="(max-width:900px) 50vw, 340px" width="400" height="532" alt="Amigos" loading="lazy" decoding="async"></a>
+      <a class="ph" href="assets/galeria/inauguracao/05-fabiana-camejo-g.webp"><img src="assets/galeria/inauguracao/05-fabiana-camejo-400.webp" srcset="assets/galeria/inauguracao/05-fabiana-camejo-400.webp 400w, assets/galeria/inauguracao/05-fabiana-camejo-800.webp 800w" sizes="(max-width:900px) 50vw, 340px" width="400" height="532" alt="Fabiana Camejo" loading="lazy" decoding="async"></a>
+      <a class="ph" href="assets/galeria/inauguracao/06-whatsapp-image-2026-11-08-at-00-10-26-2-g.webp"><img src="assets/galeria/inauguracao/06-whatsapp-image-2026-11-08-at-00-10-26-2-400.webp" srcset="assets/galeria/inauguracao/06-whatsapp-image-2026-11-08-at-00-10-26-2-400.webp 400w, assets/galeria/inauguracao/06-whatsapp-image-2026-11-08-at-00-10-26-2-g.webp 720w" sizes="(max-width:900px) 50vw, 340px" width="400" height="711" alt="Plantio na inauguração" loading="lazy" decoding="async"></a>
+      <a class="ph" href="assets/galeria/inauguracao/07-parceiros-g.webp"><img src="assets/galeria/inauguracao/07-parceiros-400.webp" srcset="assets/galeria/inauguracao/07-parceiros-400.webp 400w, assets/galeria/inauguracao/07-parceiros-800.webp 800w" sizes="(max-width:900px) 50vw, 340px" width="400" height="532" alt="Parceiros" loading="lazy" decoding="async"></a>
+      <a class="ph" href="assets/galeria/inauguracao/08-pai-e-maria-g.webp"><img src="assets/galeria/inauguracao/08-pai-e-maria-400.webp" srcset="assets/galeria/inauguracao/08-pai-e-maria-400.webp 400w, assets/galeria/inauguracao/08-pai-e-maria-800.webp 800w" sizes="(max-width:900px) 50vw, 340px" width="400" height="300" alt="Pai e Maria" loading="lazy" decoding="async"></a>
+      <a class="ph" href="assets/galeria/inauguracao/09-amigos-maga-e-joao-g.webp"><img src="assets/galeria/inauguracao/09-amigos-maga-e-joao-400.webp" srcset="assets/galeria/inauguracao/09-amigos-maga-e-joao-400.webp 314w, assets/galeria/inauguracao/09-amigos-maga-e-joao-g.webp 314w" sizes="(max-width:900px) 50vw, 340px" width="314" height="500" alt="Os amigos Maga e João" loading="lazy" decoding="async"></a>
+      <a class="ph" href="assets/galeria/inauguracao/10-vo-e-irmaozinho-da-carol-g.webp"><img src="assets/galeria/inauguracao/10-vo-e-irmaozinho-da-carol-400.webp" srcset="assets/galeria/inauguracao/10-vo-e-irmaozinho-da-carol-400.webp 400w, assets/galeria/inauguracao/10-vo-e-irmaozinho-da-carol-800.webp 800w" sizes="(max-width:900px) 50vw, 340px" width="400" height="532" alt="A vó e o irmãozinho da Carol" loading="lazy" decoding="async"></a>
+      <a class="ph" href="assets/galeria/inauguracao/11-parceiros-fabi-e-homem-aranha-g.webp"><img src="assets/galeria/inauguracao/11-parceiros-fabi-e-homem-aranha-400.webp" srcset="assets/galeria/inauguracao/11-parceiros-fabi-e-homem-aranha-400.webp 400w, assets/galeria/inauguracao/11-parceiros-fabi-e-homem-aranha-800.webp 800w" sizes="(max-width:900px) 50vw, 340px" width="400" height="532" alt="Parceiros: Fabi e o Homem-Aranha" loading="lazy" decoding="async"></a>
+      <a class="ph" href="assets/galeria/inauguracao/12-grupo-game-rosario-do-sul-g.webp"><img src="assets/galeria/inauguracao/12-grupo-game-rosario-do-sul-400.webp" srcset="assets/galeria/inauguracao/12-grupo-game-rosario-do-sul-400.webp 400w, assets/galeria/inauguracao/12-grupo-game-rosario-do-sul-g.webp 438w" sizes="(max-width:900px) 50vw, 340px" width="400" height="431" alt="Grupo GAME, de Rosário do Sul" loading="lazy" decoding="async"></a>
+      <a class="ph" href="assets/galeria/inauguracao/13-whatsapp-image-2026-11-07-at-16-59-02-g.webp"><img src="assets/galeria/inauguracao/13-whatsapp-image-2026-11-07-at-16-59-02-400.webp" srcset="assets/galeria/inauguracao/13-whatsapp-image-2026-11-07-at-16-59-02-400.webp 400w, assets/galeria/inauguracao/13-whatsapp-image-2026-11-07-at-16-59-02-800.webp 800w" sizes="(max-width:900px) 50vw, 340px" width="400" height="300" alt="Registro da inauguração" loading="lazy" decoding="async"></a>
+      <a class="ph" href="assets/galeria/inauguracao/14-familia-carol-g.webp"><img src="assets/galeria/inauguracao/14-familia-carol-400.webp" srcset="assets/galeria/inauguracao/14-familia-carol-400.webp 324w, assets/galeria/inauguracao/14-familia-carol-g.webp 324w" sizes="(max-width:900px) 50vw, 340px" width="324" height="459" alt="Família da Carol" loading="lazy" decoding="async"></a>
+      <a class="ph" href="assets/galeria/inauguracao/15-amiga-marcia-g.webp"><img src="assets/galeria/inauguracao/15-amiga-marcia-400.webp" srcset="assets/galeria/inauguracao/15-amiga-marcia-400.webp 400w, assets/galeria/inauguracao/15-amiga-marcia-g.webp 532w" sizes="(max-width:900px) 50vw, 340px" width="400" height="407" alt="A amiga Marcia" loading="lazy" decoding="async"></a>
+      <a class="ph" href="assets/galeria/inauguracao/16-whatsapp-image-2026-11-07-at-16-59-04-g.webp"><img src="assets/galeria/inauguracao/16-whatsapp-image-2026-11-07-at-16-59-04-400.webp" srcset="assets/galeria/inauguracao/16-whatsapp-image-2026-11-07-at-16-59-04-400.webp 400w, assets/galeria/inauguracao/16-whatsapp-image-2026-11-07-at-16-59-04-800.webp 800w" sizes="(max-width:900px) 50vw, 340px" width="400" height="533" alt="Famílias reunidas" loading="lazy" decoding="async"></a>
+      <a class="ph" href="assets/galeria/inauguracao/17-vera-grupo-game-g.webp"><img src="assets/galeria/inauguracao/17-vera-grupo-game-400.webp" srcset="assets/galeria/inauguracao/17-vera-grupo-game-400.webp 366w, assets/galeria/inauguracao/17-vera-grupo-game-g.webp 366w" sizes="(max-width:900px) 50vw, 340px" width="366" height="464" alt="Vera, do grupo GAME" loading="lazy" decoding="async"></a>
+      <a class="ph" href="assets/galeria/inauguracao/18-livro-da-amiga-g.webp"><img src="assets/galeria/inauguracao/18-livro-da-amiga-400.webp" srcset="assets/galeria/inauguracao/18-livro-da-amiga-400.webp 400w, assets/galeria/inauguracao/18-livro-da-amiga-800.webp 800w" sizes="(max-width:900px) 50vw, 340px" width="400" height="300" alt="O livro de uma amiga: “O olhar da janela”" loading="lazy" decoding="async"></a>
+      <a class="ph" href="assets/galeria/inauguracao/19-whatsapp-image-2026-11-26-at-00-30-27-g.webp"><img src="assets/galeria/inauguracao/19-whatsapp-image-2026-11-26-at-00-30-27-400.webp" srcset="assets/galeria/inauguracao/19-whatsapp-image-2026-11-26-at-00-30-27-400.webp 315w, assets/galeria/inauguracao/19-whatsapp-image-2026-11-26-at-00-30-27-g.webp 315w" sizes="(max-width:900px) 50vw, 340px" width="315" height="503" alt="Balões brancos" loading="lazy" decoding="async"></a>
+      </div>
+    </div>
+    <div class="album" id="g-dia-a-dia" role="tabpanel" aria-labelledby="t-dia-a-dia" hidden>
+      <p class="album-intro">Os encontros, os cuidados com as árvores e o segundo plantio, em 28 de novembro.</p>
+      <div class="videos">
+        <button class="yt" type="button" data-video="tami" hidden><span class="yt-t">No bosque</span></button>
+        <button class="yt" type="button" data-video="dia-24-11" hidden><span class="yt-t">Dia a dia no bosque</span></button>
+      </div>
+      <div class="grid">
+      <a class="ph" href="assets/galeria/dia-a-dia/01-time-da-organizacao-g.webp"><img src="assets/galeria/dia-a-dia/01-time-da-organizacao-400.webp" srcset="assets/galeria/dia-a-dia/01-time-da-organizacao-400.webp 400w, assets/galeria/dia-a-dia/01-time-da-organizacao-g.webp 640w" sizes="(max-width:900px) 50vw, 340px" width="400" height="400" alt="O time da organização" loading="lazy" decoding="async"></a>
+      <a class="ph" href="assets/galeria/dia-a-dia/02-foto1-g.webp"><img src="assets/galeria/dia-a-dia/02-foto1-400.webp" srcset="assets/galeria/dia-a-dia/02-foto1-400.webp 400w, assets/galeria/dia-a-dia/02-foto1-800.webp 800w" sizes="(max-width:900px) 50vw, 340px" width="400" height="300" alt="Mãos que plantam" loading="lazy" decoding="async"></a>
+      <a class="ph" href="assets/galeria/dia-a-dia/03-whatsapp-image-2026-11-28-at-12-02-41-g.webp"><img src="assets/galeria/dia-a-dia/03-whatsapp-image-2026-11-28-at-12-02-41-400.webp" srcset="assets/galeria/dia-a-dia/03-whatsapp-image-2026-11-28-at-12-02-41-400.webp 400w, assets/galeria/dia-a-dia/03-whatsapp-image-2026-11-28-at-12-02-41-800.webp 800w" sizes="(max-width:900px) 50vw, 340px" width="400" height="180" alt="Segundo plantio, 28 de novembro" loading="lazy" decoding="async"></a>
+      <a class="ph" href="assets/galeria/dia-a-dia/04-img-20261119-wa0082-g.webp"><img src="assets/galeria/dia-a-dia/04-img-20261119-wa0082-400.webp" srcset="assets/galeria/dia-a-dia/04-img-20261119-wa0082-400.webp 400w, assets/galeria/dia-a-dia/04-img-20261119-wa0082-800.webp 800w" sizes="(max-width:900px) 50vw, 340px" width="400" height="711" alt="No bosque" loading="lazy" decoding="async"></a>
+      <a class="ph" href="assets/galeria/dia-a-dia/05-foto2-g.webp"><img src="assets/galeria/dia-a-dia/05-foto2-400.webp" srcset="assets/galeria/dia-a-dia/05-foto2-400.webp 400w, assets/galeria/dia-a-dia/05-foto2-800.webp 800w" sizes="(max-width:900px) 50vw, 340px" width="400" height="300" alt="Um abraço" loading="lazy" decoding="async"></a>
+      <a class="ph" href="assets/galeria/dia-a-dia/06-whatsapp-image-2026-11-28-at-12-02-47-g.webp"><img src="assets/galeria/dia-a-dia/06-whatsapp-image-2026-11-28-at-12-02-47-400.webp" srcset="assets/galeria/dia-a-dia/06-whatsapp-image-2026-11-28-at-12-02-47-400.webp 400w, assets/galeria/dia-a-dia/06-whatsapp-image-2026-11-28-at-12-02-47-g.webp 720w" sizes="(max-width:900px) 50vw, 340px" width="400" height="888" alt="Um ipê com sua placa" loading="lazy" decoding="async"></a>
+      <a class="ph" href="assets/galeria/dia-a-dia/07-foto-9-g.webp"><img src="assets/galeria/dia-a-dia/07-foto-9-400.webp" srcset="assets/galeria/dia-a-dia/07-foto-9-400.webp 400w, assets/galeria/dia-a-dia/07-foto-9-800.webp 800w" sizes="(max-width:900px) 50vw, 340px" width="400" height="180" alt="Roda de mãos dadas" loading="lazy" decoding="async"></a>
+      <a class="ph" href="assets/galeria/dia-a-dia/08-img-20261119-091611-g.webp"><img src="assets/galeria/dia-a-dia/08-img-20261119-091611-400.webp" srcset="assets/galeria/dia-a-dia/08-img-20261119-091611-400.webp 400w, assets/galeria/dia-a-dia/08-img-20261119-091611-800.webp 800w" sizes="(max-width:900px) 50vw, 340px" width="400" height="889" alt="Dia de cuidar do bosque" loading="lazy" decoding="async"></a>
+      <a class="ph" href="assets/galeria/dia-a-dia/09-foto-4-g.webp"><img src="assets/galeria/dia-a-dia/09-foto-4-400.webp" srcset="assets/galeria/dia-a-dia/09-foto-4-400.webp 400w, assets/galeria/dia-a-dia/09-foto-4-800.webp 800w" sizes="(max-width:900px) 50vw, 340px" width="400" height="300" alt="Encontro no bosque" loading="lazy" decoding="async"></a>
+      <a class="ph" href="assets/galeria/dia-a-dia/10-foto11-g.webp"><img src="assets/galeria/dia-a-dia/10-foto11-400.webp" srcset="assets/galeria/dia-a-dia/10-foto11-400.webp 400w, assets/galeria/dia-a-dia/10-foto11-800.webp 800w" sizes="(max-width:900px) 50vw, 340px" width="400" height="711" alt="O bosque à noite" loading="lazy" decoding="async"></a>
+      <a class="ph" href="assets/galeria/dia-a-dia/11-foto-6-g.webp"><img src="assets/galeria/dia-a-dia/11-foto-6-400.webp" srcset="assets/galeria/dia-a-dia/11-foto-6-400.webp 400w, assets/galeria/dia-a-dia/11-foto-6-800.webp 800w" sizes="(max-width:900px) 50vw, 340px" width="400" height="180" alt="O bosque crescendo" loading="lazy" decoding="async"></a>
+      <a class="ph" href="assets/galeria/dia-a-dia/12-img-20261119-110546-g.webp"><img src="assets/galeria/dia-a-dia/12-img-20261119-110546-400.webp" srcset="assets/galeria/dia-a-dia/12-img-20261119-110546-400.webp 400w, assets/galeria/dia-a-dia/12-img-20261119-110546-800.webp 800w" sizes="(max-width:900px) 50vw, 340px" width="400" height="889" alt="Junto ao ipê" loading="lazy" decoding="async"></a>
+      <a class="ph" href="assets/galeria/dia-a-dia/13-foto-7-g.webp"><img src="assets/galeria/dia-a-dia/13-foto-7-400.webp" srcset="assets/galeria/dia-a-dia/13-foto-7-400.webp 400w, assets/galeria/dia-a-dia/13-foto-7-800.webp 800w" sizes="(max-width:900px) 50vw, 340px" width="400" height="180" alt="Famílias no bosque" loading="lazy" decoding="async"></a>
+      <a class="ph" href="assets/galeria/dia-a-dia/14-foto-3-g.webp"><img src="assets/galeria/dia-a-dia/14-foto-3-400.webp" srcset="assets/galeria/dia-a-dia/14-foto-3-400.webp 400w, assets/galeria/dia-a-dia/14-foto-3-g.webp 720w" sizes="(max-width:900px) 50vw, 340px" width="400" height="711" alt="Momento no bosque" loading="lazy" decoding="async"></a>
+      <a class="ph" href="assets/galeria/dia-a-dia/15-foto-8-g.webp"><img src="assets/galeria/dia-a-dia/15-foto-8-400.webp" srcset="assets/galeria/dia-a-dia/15-foto-8-400.webp 400w, assets/galeria/dia-a-dia/15-foto-8-800.webp 800w" sizes="(max-width:900px) 50vw, 340px" width="400" height="180" alt="Amigas no bosque" loading="lazy" decoding="async"></a>
+      </div>
+    </div>
+  </div>
+</section>
+
 <!-- ===== cuidar (floresta) ===== -->
 <section class="sec forest">
   <svg class="wave" viewBox="0 0 1440 70" preserveAspectRatio="none" aria-hidden="true"><path d="M0 0 H1440 V25 C1180 60 980 15 720 40 S220 55 0 30Z" fill="var(--cream)"/></svg>
@@ -183,7 +263,7 @@
 <footer id="contato" class="foot">
   <svg class="wave" viewBox="0 0 1440 90" preserveAspectRatio="none" aria-hidden="true"><path d="M0 0 H1440 V40 C1300 80 1180 30 1040 55 S760 85 620 50 S280 20 140 60 S40 70 0 55Z" fill="var(--mist)"/></svg>
   <div class="wrap foot-in">
-    <div class="foot-logo"><img src="assets/logo.png" alt="" width="200" height="172"></div>
+    <div class="foot-logo"><img src="assets/logo.webp" alt="" width="200" height="172"></div>
     <div>
       <h2>Fale com a gente</h2>
       <p>Para famílias, voluntários, doadores e parceiros. Será um prazer conversar.</p>
@@ -197,6 +277,15 @@
   </div>
   <p class="copy">Bosque das Borboletas · Para que o amor continue florescendo.</p>
 </footer>
+
+<!-- foto ampliada -->
+<dialog class="lb" id="lb" aria-label="Foto ampliada">
+  <figure><img alt=""><figcaption></figcaption></figure>
+  <button class="lb-btn lb-close" type="button" aria-label="Fechar">&times;</button>
+  <button class="lb-btn lb-prev" type="button" aria-label="Foto anterior">&lsaquo;</button>
+  <button class="lb-btn lb-next" type="button" aria-label="Próxima foto">&rsaquo;</button>
+  <p class="lb-count"></p>
+</dialog>
 
 <script src="script.js"></script>
 </body>

@@ -2,6 +2,14 @@
 const WHATSAPP = "555399557183";           // 55 + DDD + número
 const PLANTIO = new Date("2026-11-28T10:00:00-03:00");
 const QTD_BORBOLETAS = 3;                  // borboletas voando pela página
+// Vídeos da galeria: cole o link do YouTube de cada um (vídeo sem link não aparece)
+const VIDEOS = {
+  "comeco":        "",   // 1º vídeo - como tudo começou_.mp4
+  "inauguracao":   "",   // Vídeo Inauguração.mov
+  "inauguracao-2": "",   // WhatsApp Video 2026-11-07 at 13.56.36 (1).mp4
+  "tami":          "",   // Tami - postar.MP4
+  "dia-24-11":     "",   // WhatsApp Video 2026-11-24 at 21.41.09 (4).mp4
+};
 // =====================================
 
 const reduce = matchMedia("(prefers-reduced-motion: reduce)").matches;
@@ -46,6 +54,80 @@ document.querySelectorAll("[data-wa]").forEach(a => {
     a.href = "https://wa.me/" + WHATSAPP + "?text=" + encodeURIComponent(a.dataset.wa);
     a.target = "_blank"; a.rel = "noopener";
   }
+});
+
+// ---- Galeria: abas ----
+const tabs = [...document.querySelectorAll('.tabs [role="tab"]')];
+function showTab(t, focus) {
+  tabs.forEach(b => {
+    const on = b === t;
+    b.setAttribute("aria-selected", on);
+    b.tabIndex = on ? 0 : -1;
+    document.getElementById(b.getAttribute("aria-controls")).hidden = !on;
+  });
+  if (focus) t.focus();
+}
+tabs.forEach((t, i) => {
+  t.addEventListener("click", () => showTab(t));
+  t.addEventListener("keydown", e => {
+    const d = { ArrowRight: 1, ArrowLeft: -1 }[e.key];
+    if (d) { e.preventDefault(); showTab(tabs[(i + d + tabs.length) % tabs.length], true); }
+  });
+});
+
+// ---- Galeria: vídeos do YouTube (o player só carrega ao clicar) ----
+const ytId = v => (v.match(/(?:youtu\.be\/|v=|shorts\/|embed\/)([\w-]{11})/) || [, /^[\w-]{11}$/.test(v) ? v : ""])[1];
+document.querySelectorAll(".yt").forEach(b => {
+  const id = ytId(VIDEOS[b.dataset.video] || "");
+  if (!id) return;
+  b.hidden = false;
+  b.style.backgroundImage = `url(https://i.ytimg.com/vi/${id}/hqdefault.jpg)`;
+  b.setAttribute("aria-label", "Assistir: " + b.textContent);
+  b.addEventListener("click", () => {
+    if (b.classList.contains("on")) return;
+    b.classList.add("on");
+    const f = document.createElement("iframe");
+    f.src = `https://www.youtube-nocookie.com/embed/${id}?autoplay=1&rel=0&playsinline=1`;
+    f.title = b.textContent;
+    f.allow = "autoplay; encrypted-media; picture-in-picture; fullscreen";
+    f.allowFullscreen = true;
+    b.appendChild(f);
+  }, { once: true });
+});
+
+// ---- Galeria: foto ampliada ----
+const lb = document.getElementById("lb");
+const lbImg = lb.querySelector("img"), lbCap = lb.querySelector("figcaption"), lbCount = lb.querySelector(".lb-count");
+let lbList = [], lbI = 0;
+function lbShow(i) {
+  lbI = (i + lbList.length) % lbList.length;
+  const a = lbList[lbI], alt = a.querySelector("img").alt;
+  lbImg.src = a.href; lbImg.alt = alt;
+  lbCap.textContent = alt;
+  lbCount.textContent = `${lbI + 1} de ${lbList.length}`;
+  [1, -1].forEach(d => { new Image().src = lbList[(lbI + d + lbList.length) % lbList.length].href; });
+}
+document.querySelectorAll(".grid").forEach(g => {
+  const items = [...g.querySelectorAll(".ph")];
+  items.forEach((a, i) => a.addEventListener("click", e => {
+    e.preventDefault();
+    lbList = items; lbShow(i); lb.showModal();
+  }));
+});
+lb.querySelector(".lb-close").onclick = () => lb.close();
+lb.querySelector(".lb-prev").onclick = () => lbShow(lbI - 1);
+lb.querySelector(".lb-next").onclick = () => lbShow(lbI + 1);
+lb.addEventListener("click", e => { if (e.target === lb || e.target.tagName === "FIGURE") lb.close(); });
+lb.addEventListener("keydown", e => {
+  if (e.key === "ArrowRight") lbShow(lbI + 1);
+  if (e.key === "ArrowLeft") lbShow(lbI - 1);
+});
+let tx = null;
+lb.addEventListener("touchstart", e => { tx = e.touches[0].clientX; }, { passive: true });
+lb.addEventListener("touchend", e => {
+  if (tx === null) return;
+  const dx = e.changedTouches[0].clientX - tx; tx = null;
+  if (Math.abs(dx) > 50) lbShow(lbI + (dx < 0 ? 1 : -1));
 });
 
 // ---- Contagem regressiva ----
@@ -186,7 +268,7 @@ if (!reduce) {
 
   // ---- Clique/toque: solta duas borboletinhas ----
   addEventListener("pointerdown", e => {
-    if (e.target.closest("a,button")) return;
+    if (e.target.closest("a,button,dialog")) return;
     for (let i = 0; i < 2; i++) {
       const b = makeBf("spawn"); b.style.width = "24px"; b.style.height = "19px";
       const dx = (Math.random() - .5) * 200;
